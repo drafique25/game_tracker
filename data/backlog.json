@@ -1,0 +1,383 @@
+[
+  {
+    "title": "A Plague Tale: Innocence",
+    "steamAppId": 752590,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Far Cry 4",
+    "platform": "steam",
+    "steamAppId": 298110,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/298110/731cff7e53820cb83436f93bfa86e493f6a0af45/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "Maybe"
+  },
+  {
+    "title": "Final Fantasy XVI",
+    "platform": "ps5",
+    "steamAppId": 2515020,
+    "thumb": "https://img.psnprofiles.com/game/l/22648/edc71f07-9e01-42f1-807d-9fa91b3bae39.png",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Half Life 2",
+    "platform": "steam",
+    "steamAppId": 220,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "No",
+    "notes": "1.2h played on Steam, last 2026-01-26."
+  },
+  {
+    "title": "Halo 4",
+    "platform": "steam",
+    "steamAppId": 976730,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976730/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Halo Reach",
+    "platform": "steam",
+    "steamAppId": 976730,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976730/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Hogwarts Legacy",
+    "steamAppId": 990080,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Little Nightmares Enhanced Edition",
+    "platform": "steam",
+    "steamAppId": 424840,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/facf9a7a675c6d7f210d96d6b111caffe0386cd5/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Mass Effect",
+    "platform": "steam",
+    "steamAppId": 1328670,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "No",
+    "notes": "1.1h played on Steam, last 2025-12-23."
+  },
+  {
+    "title": "Mass Effect 3",
+    "platform": "steam",
+    "steamAppId": 1328670,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Shadow of the Tomb Raider",
+    "platform": "steam",
+    "steamAppId": 750920,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750920/86f9744a410121ff869cc19f63aa9e3dfcf54b8d/header_alt_assets_0.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Crisis Core: Final Fantasy VII Reunion",
+    "platform": "ps5",
+    "steamAppId": 1608070,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608070/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "wantsPlatinum": "Maybe"
+  },
+  {
+    "title": "Chrono Trigger",
+    "platform": "steam",
+    "steamAppId": 613830,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613830/header.jpg",
+    "priority": "low",
+    "progress": 0.05,
+    "wantsPlatinum": "Maybe",
+    "notes": "2.2h played on Steam, last 2025-04-25."
+  },
+  {
+    "title": "Death Stranding",
+    "platform": "ps4",
+    "steamAppId": 1850570,
+    "thumb": "https://img.psnprofiles.com/game/l/9955/cb0cb4e9-c805-4906-a3ac-a97c2ff26b76.png",
+    "priority": "low",
+    "progress": 0.05,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Hollow Knight",
+    "platform": "steam",
+    "steamAppId": 367520,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg",
+    "priority": "low",
+    "progress": 0.05,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Kingdom Come Deliverence",
+    "platform": "ps5",
+    "steamAppId": 379430,
+    "thumb": "https://img.psnprofiles.com/game/l/7215/ceae6367-f1e3-4230-9f01-239db614c7a5.png",
+    "priority": "low",
+    "progress": 0.05,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Assassins Creed Valhalla",
+    "platform": "ps5",
+    "steamAppId": 2208920,
+    "thumb": "https://img.psnprofiles.com/game/l/11783/49dccadf-71db-4dcc-9a37-39659bceb24f.png",
+    "priority": "low",
+    "progress": 0.1,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Fallout 4",
+    "platform": "ps4",
+    "steamAppId": 377160,
+    "thumb": "https://img.psnprofiles.com/game/l/4012/834e1909-45bf-4786-9d4b-384d444be1eb.png",
+    "priority": "low",
+    "progress": 0.1,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Fallout: New Vegas",
+    "platform": "steam",
+    "steamAppId": 22380,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg",
+    "priority": "low",
+    "progress": 0.1,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Mass Effect 2",
+    "platform": "steam",
+    "steamAppId": 1328670,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg",
+    "priority": "med",
+    "progress": 0.1,
+    "wantsPlatinum": "Yes"
+  },
+  {
+    "title": "Splinter Cell Chaos Theory",
+    "platform": "steam",
+    "steamAppId": 13570,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13570/header.jpg",
+    "priority": "low",
+    "progress": 0.1,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Nier: Automata",
+    "platform": "steam",
+    "steamAppId": 524220,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg",
+    "priority": "high",
+    "progress": 0.2,
+    "wantsPlatinum": "Maybe",
+    "notes": "Currently playing."
+  },
+  {
+    "title": "Shadow of Morder",
+    "platform": "ps4",
+    "steamAppId": 241930,
+    "thumb": "https://img.psnprofiles.com/game/l/3559/7b028429-8d1a-4765-84a0-ef1f420942e3.png",
+    "priority": "med",
+    "progress": 0.2,
+    "wantsPlatinum": "Yes"
+  },
+  {
+    "title": "Just Cause 3",
+    "platform": "ps4",
+    "steamAppId": 225540,
+    "thumb": "https://img.psnprofiles.com/game/l/4069/398aa030-6807-478c-9322-f0785b163fa8.png",
+    "priority": "med",
+    "progress": 0.25,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "The Last of Us",
+    "platform": "ps4",
+    "thumb": "https://img.psnprofiles.com/game/l/2752/90044d08-bc2b-46c7-a738-3592c4f76ff4.png",
+    "priority": "med",
+    "progress": 0.25,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "GOW Ragnarok Valhalla DLC",
+    "platform": "ps5",
+    "steamAppId": 2322010,
+    "thumb": "https://img.psnprofiles.com/game/l/19260/484f489a-19bd-46bb-8c65-82741c3674e8.png",
+    "priority": "med",
+    "progress": 0.7
+  },
+  {
+    "title": "Ni No Kuni II Revanent Kingdom",
+    "platform": "ps4",
+    "steamAppId": 589360,
+    "thumb": "https://img.psnprofiles.com/game/l/7410/04ed7443-5976-4cfe-ae35-3c27d2f571ac.png",
+    "priority": "med",
+    "progress": 0.8,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "DOOM",
+    "platform": "ps4",
+    "thumb": "https://img.psnprofiles.com/game/l/4710/34548a39-27a1-488f-9f17-6e73a79ccc22.png",
+    "priority": "med",
+    "progress": 0.9,
+    "wantsPlatinum": "No"
+  },
+  {
+    "title": "Battlefield 6",
+    "platform": "steam",
+    "steamAppId": 2807960,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "The Binding of Isaac: Rebirth",
+    "platform": "steam",
+    "steamAppId": 250900,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "Devil's Kiss",
+    "platform": "steam",
+    "steamAppId": 1213550,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1213550/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "The Elder Scrolls II: Daggerfall",
+    "platform": "steam",
+    "steamAppId": 1812390,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812390/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "The Elder Scrolls V: Skyrim Special Edition (PC)",
+    "platform": "steam",
+    "steamAppId": 489830,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "notes": "Steam copy on PC, not played yet. (The PS5 version is already platinumed.)"
+  },
+  {
+    "title": "The Elder Scrolls: Arena",
+    "platform": "steam",
+    "steamAppId": 1812290,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812290/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "Half-Life 2: Deathmatch",
+    "platform": "steam",
+    "steamAppId": 320,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "Half-Life Deathmatch: Source",
+    "platform": "steam",
+    "steamAppId": 360,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "Heavy Rain",
+    "platform": "steam",
+    "steamAppId": 960910,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960910/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "Lair of the Clockwork God",
+    "platform": "steam",
+    "steamAppId": 1060600,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1060600/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "Left 4 Dead 2",
+    "platform": "steam",
+    "steamAppId": 550,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "Queen's Domain Demo",
+    "platform": "steam",
+    "steamAppId": 4081520,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4081520/19ff31f708e0c5c114cf885269db322554136a4f/header.jpg",
+    "priority": "low",
+    "progress": 0,
+    "demo": true
+  },
+  {
+    "title": "Stick Fight: The Game",
+    "platform": "steam",
+    "steamAppId": 674940,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/674940/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "Totally Accurate Battle Simulator",
+    "platform": "steam",
+    "steamAppId": 508440,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/508440/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "Watch_Dogs",
+    "platform": "steam",
+    "steamAppId": 243470,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/243470/header.jpg",
+    "priority": "low",
+    "progress": 0
+  },
+  {
+    "title": "Watch_Dogs 2",
+    "platform": "steam",
+    "steamAppId": 447040,
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/header.jpg",
+    "priority": "low",
+    "progress": 0
+  }
+]

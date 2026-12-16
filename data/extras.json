@@ -1,0 +1,356 @@
+{
+ "top10": {
+  "updated": "2026-03-31",
+  "note": "Only completed games included",
+  "games": [
+   {
+    "rank": 1,
+    "title": "FINAL FANTASY VII",
+    "game": "final-fantasy-vii"
+   },
+   {
+    "rank": 2,
+    "title": "FINAL FANTASY VII REMAKE/REBIRTH",
+    "game": "final-fantasy-vii-remake",
+    "hours": 340,
+    "games": [
+     "final-fantasy-vii-remake",
+     "final-fantasy-vii-rebirth"
+    ]
+   },
+   {
+    "rank": 3,
+    "title": "Bioshock",
+    "game": "bioshock-remastered"
+   },
+   {
+    "rank": 4,
+    "title": "Red Dead Redemption 2",
+    "game": "red-dead-redemption-2"
+   },
+   {
+    "rank": 5,
+    "title": "Little Big Planet 2",
+    "game": "littlebigplanet-2"
+   },
+   {
+    "rank": 6,
+    "title": "The Elder Scrolls V: Skyrim",
+    "game": "skyrim-special-edition"
+   },
+   {
+    "rank": 7,
+    "title": "Fifa World Cup South Africa 2010",
+    "game": "2010-fifa-world-cup-south-africa"
+   },
+   {
+    "rank": 8,
+    "title": "God of War (2018)",
+    "game": "god-of-war-2018"
+   },
+   {
+    "rank": 9,
+    "title": "Assassins' Creed III",
+    "game": "assassin-s-creed-iii"
+   },
+   {
+    "rank": 10,
+    "title": "Expedition 33",
+    "game": "clair-obscur-expedition-33"
+   }
+  ]
+ },
+ "platinums": [
+  {
+   "no": 1,
+   "console": "PS4",
+   "title": "Assassin's Creed Syndicate",
+   "game": "assassin-s-creed-syndicate",
+   "difficulty": 3.0,
+   "fun": 7.0,
+   "hours": null,
+   "date": "2016-08-09"
+  },
+  {
+   "no": 2,
+   "console": "PS4",
+   "title": "FINAL FANTASY XV",
+   "game": "final-fantasy-xv",
+   "difficulty": 6.5,
+   "fun": 5.0,
+   "hours": null,
+   "date": "2017-07-28"
+  },
+  {
+   "no": 3,
+   "console": "PS4",
+   "title": "Assassin's Creed Origins",
+   "game": "assassin-s-creed-origins",
+   "difficulty": 6.5,
+   "fun": 6.0,
+   "hours": null,
+   "date": "2018-02-18"
+  },
+  {
+   "no": 4,
+   "console": "PS4",
+   "title": "Crash Bandicoot",
+   "game": "crash-bandicoot-n-sane-trilogy-crash-bandicoot",
+   "difficulty": 9.0,
+   "fun": 6.0,
+   "hours": null,
+   "date": "2018-03-11"
+  },
+  {
+   "no": 5,
+   "console": "PS4",
+   "title": "Crash Bandicoot: Warped",
+   "game": "crash-bandicoot-n-sane-trilogy-crash-bandicoot-warped",
+   "difficulty": 3.0,
+   "fun": 7.0,
+   "hours": null,
+   "date": "2018-03-16"
+  },
+  {
+   "no": 6,
+   "console": "PS4",
+   "title": "Crash Bandicoot 2: Cortex Strikes Back",
+   "game": "crash-bandicoot-n-sane-trilogy-crash-bandicoot-2-cortex-strikes-back",
+   "difficulty": 4.0,
+   "fun": 6.0,
+   "hours": null,
+   "date": "2018-08-02"
+  },
+  {
+   "no": 7,
+   "console": "PS4",
+   "title": "Marvel's Spider-Man",
+   "game": "marvel-s-spider-man",
+   "difficulty": 2.0,
+   "fun": 5.0,
+   "hours": null,
+   "date": "2019-01-06"
+  },
+  {
+   "no": 8,
+   "console": "PS4",
+   "title": "FINAL FANTASY VII REMAKE",
+   "game": "final-fantasy-vii-remake",
+   "difficulty": 7.0,
+   "fun": 7.0,
+   "hours": 95.0,
+   "date": "2020-05-13"
+  },
+  {
+   "no": 9,
+   "console": "PS4",
+   "title": "FINAL FANTASY VII",
+   "game": "final-fantasy-vii",
+   "difficulty": 3.0,
+   "fun": 6.0,
+   "hours": "70-80",
+   "date": "2020-06-01"
+  },
+  {
+   "no": 10,
+   "console": "PS4",
+   "title": "Horizon Zero Dawn",
+   "game": "horizon-zero-dawn",
+   "difficulty": 5.0,
+   "fun": 6.0,
+   "hours": "50-60",
+   "date": "2020-06-06"
+  },
+  {
+   "no": 11,
+   "console": "PS4",
+   "title": "Ratchet and Clank",
+   "game": "ratchet-clank",
+   "difficulty": 6.0,
+   "fun": 8.0,
+   "hours": null,
+   "date": "2020-06-16"
+  },
+  {
+   "no": 12,
+   "console": "PS4",
+   "title": "Ghost of Tsushima",
+   "game": "ghost-of-tsushima",
+   "difficulty": 5.0,
+   "fun": 7.0,
+   "hours": null,
+   "date": "2020-08-05"
+  },
+  {
+   "no": 13,
+   "console": "PS4",
+   "title": "BioShock Remastered",
+   "game": "bioshock-remastered",
+   "difficulty": 5.5,
+   "fun": 6.0,
+   "hours": null,
+   "date": "2020-12-29"
+  },
+  {
+   "no": 14,
+   "console": "PS5",
+   "title": "FINAL FANTASY VII REMAKE",
+   "game": "final-fantasy-vii-remake",
+   "difficulty": 1.0,
+   "fun": null,
+   "hours": null,
+   "date": "2021-12-21"
+  },
+  {
+   "no": 15,
+   "console": "PS5",
+   "title": "ASTRO'S PLAYROOM",
+   "game": "astro-s-playroom",
+   "difficulty": 4.0,
+   "fun": 9.0,
+   "hours": null,
+   "date": "2021-12-31"
+  },
+  {
+   "no": 16,
+   "console": "PS5",
+   "title": "Marvels Spider-Man: Miles Morales",
+   "game": "marvel-s-spider-man-miles-morales",
+   "difficulty": 2.0,
+   "fun": 5.0,
+   "hours": null,
+   "date": "2022-07-08"
+  },
+  {
+   "no": 17,
+   "console": "PS5",
+   "title": "Stray",
+   "game": "stray",
+   "difficulty": 6.0,
+   "fun": 8.0,
+   "hours": null,
+   "date": "2022-07-31"
+  },
+  {
+   "no": 18,
+   "console": "PS5",
+   "title": "FINAL FANTASY VII REBIRTH",
+   "game": "final-fantasy-vii-rebirth",
+   "difficulty": 10.0,
+   "fun": 7.0,
+   "hours": "210-220",
+   "date": "2024-06-15"
+  },
+  {
+   "no": 19,
+   "console": "PS5",
+   "title": "Spyro Reignited Trilogy - Spyro The Dragon",
+   "game": "spyro-reignited-trilogy-spyro-the-dragon",
+   "difficulty": 2.0,
+   "fun": 8.5,
+   "hours": 8.5,
+   "date": "2024-07-21"
+  },
+  {
+   "no": 20,
+   "console": "PS5",
+   "title": "Skyrim: Special Edition",
+   "game": "skyrim-special-edition",
+   "difficulty": 6.0,
+   "fun": 6.5,
+   "hours": "117-120",
+   "date": "2024-10-10"
+  },
+  {
+   "no": 21,
+   "console": "PS5",
+   "title": "Spyro Reignited Trilogy - Spyro 2: Ripto's Rage!",
+   "game": "spyro-reignited-trilogy-spyro-2-ripto-s-rage",
+   "difficulty": 3.5,
+   "fun": 7.0,
+   "hours": 14.5,
+   "date": "2024-12-19"
+  },
+  {
+   "no": 22,
+   "console": "PS5",
+   "title": "Spyro Reignited Trilogy - Spyro 3: Year of the Dragon",
+   "game": "spyro-reingnited-trilogy-spyro-3-year-of-the-dragon",
+   "difficulty": 3.0,
+   "fun": 6.5,
+   "hours": 14.0,
+   "date": "2024-12-29"
+  },
+  {
+   "no": 23,
+   "console": "PS5",
+   "title": "Bioshock 2 Remastered",
+   "game": "bioshock-2-remastered",
+   "difficulty": 6.0,
+   "fun": 6.0,
+   "hours": 30.0,
+   "date": "2025-12-29"
+  },
+  {
+   "no": 24,
+   "console": "PS5",
+   "title": "God of War III Remastered",
+   "game": "god-of-war-iii-remastered",
+   "difficulty": 4.0,
+   "fun": 7.0,
+   "hours": 18.0,
+   "date": "2026-05-12"
+  }
+ ],
+ "platTargets": [
+  {
+   "title": "Spyro 3: Year of the Dragon",
+   "game": "spyro-reingnited-trilogy-spyro-3-year-of-the-dragon",
+   "estHours": 12.0,
+   "estDifficulty": 3.0,
+   "done": true
+  },
+  {
+   "title": "DETROIT: BECOME HUMAN",
+   "game": "detroit-become-human",
+   "estHours": 15.0,
+   "estDifficulty": 4.0,
+   "done": false
+  },
+  {
+   "title": "Untilted Goose Game",
+   "game": "untitles-goose-game",
+   "estHours": 3.0,
+   "estDifficulty": 4.0,
+   "done": false
+  },
+  {
+   "title": "AC2 Remastered",
+   "game": "assassin-s-creed-ii-remastered",
+   "estHours": 40.0,
+   "estDifficulty": 5.0,
+   "done": false
+  },
+  {
+   "title": "Bioshock 2 Remastered",
+   "game": "bioshock-2-remastered",
+   "estHours": 15.0,
+   "estDifficulty": 6.0,
+   "done": true
+  },
+  {
+   "title": "FFX HD Remaster",
+   "game": "final-fantasy-x-hd-remaster",
+   "estHours": 30.0,
+   "estDifficulty": 6.0,
+   "done": false
+  },
+  {
+   "title": "God of War III Remastered",
+   "game": "god-of-war-iii-remastered",
+   "estHours": 7.0,
+   "estDifficulty": 4.0,
+   "done": true
+  }
+ ]
+}

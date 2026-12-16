@@ -1,0 +1,85 @@
+{
+  "source": "psnprofiles.com",
+  "updated": "2026-12-16",
+  "breakdown": {
+    "platinums": 24,
+    "gold": 131,
+    "silver": 471,
+    "bronze": 2032
+  },
+  "rarity": {
+    "Ultra Rare": 6,
+    "Very Rare": 45,
+    "Rare": 257,
+    "Uncommon": 1154,
+    "Common": 1196
+  },
+  "gamesPlayed": 130,
+  "completedGames": 13,
+  "trophiesPerDay": 0.44,
+  "rarest": [
+    {
+      "name": "Hair Away From Death",
+      "game": "Cabela's Dangerous Hunts 2011",
+      "pct": 3.74
+    },
+    {
+      "name": "We'll just score more",
+      "game": "2010 FIFA World Cup: South Africa",
+      "pct": 4.28
+    },
+    {
+      "name": "I. AM. INVINCIBLE!",
+      "game": "LittleBigPlanet 3",
+      "pct": 4.42
+    },
+    {
+      "name": "Graduation Day",
+      "game": "LittleBigPlanet 3",
+      "pct": 4.45
+    },
+    {
+      "name": "Graduate",
+      "game": "LittleBigPlanet 3",
+      "pct": 4.46
+    }
+  ],
+  "milestones": [
+    {
+      "label": "First Trophy",
+      "name": "Fashion Sense",
+      "game": "LittleBigPlanet",
+      "date": "2009"
+    },
+    {
+      "label": "First Platinum",
+      "name": "Master Assassin",
+      "game": "Assassin's Creed Syndicate",
+      "date": "2016-08-09"
+    },
+    {
+      "label": "Fastest Platinum",
+      "name": "Master of Fate",
+      "game": "Final Fantasy VII Remake",
+      "date": "2020-05-13"
+    },
+    {
+      "label": "10th Platinum",
+      "name": "All trophies obtained",
+      "game": "Horizon Zero Dawn",
+      "date": "2020-06-11"
+    },
+    {
+      "label": "20th Platinum",
+      "name": "Platinum Trophy",
+      "game": "The Elder Scrolls V: Skyrim",
+      "date": "2024-10-11"
+    },
+    {
+      "label": "Latest Platinum",
+      "name": "King of the Hill",
+      "game": "God of War III Remastered",
+      "date": "2026-05-13"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "2026": {
+    "tagline": "The year of the Ghost of Sparta: six God of War games in forty days.",
+    "achievementsEarned": 235,
+    "platformHours": {
+      "steam": 175,
+      "gog": 1.7,
+      "ps5": 18,
+      "rpcs3": 14.7,
+      "pcsx2": 33.7,
+      "ppsspp": 11,
+      "duckstation": 0.7,
+      "dolphin": 0.4
+    },
+    "topGames": [
+      "pragmata",
+      "god-of-war-ii",
+      "god-of-war-iii-remastered",
+      "portal-2",
+      "god-of-war"
+    ],
+    "highlights": [
+      {
+        "label": "GOD OF WAR MARATHON",
+        "value": "6 GAMES",
+        "detail": "God of War (Apr 8) to Ascension (May 17) across PCSX2, PPSSPP, PS5 and RPCS3. About 60 hours of Kratos."
+      },
+      {
+        "label": "LATEST PLATINUM",
+        "value": "GOW III",
+        "detail": "God of War III Remastered, platinum in 4 days. Only 14.9% of players have it."
+      },
+      {
+        "label": "EMULATOR HOURS",
+        "value": "61H",
+        "detail": "PCSX2, RPCS3, PPSSPP, DuckStation and Dolphin combined."
+      },
+      {
+        "label": "PERFECT 10s",
+        "value": "3",
+        "detail": "God of War II, God of War III Remastered and Pragmata."
+      },
+      {
+        "label": "PORTAL SPEEDRUN",
+        "value": "5 DAYS",
+        "detail": "Portal on Jan 22, Portal 2 on Jan 26."
+      },
+      {
+        "label": "EMULATOR SAMPLER",
+        "value": "18 GAMES",
+        "detail": "Booted up 18 more retro games on emulators just to try them."
+      },
+      {
+        "label": "STEAM REPLAY",
+        "value": "24 GAMES",
+        "detail": "17 of them new to you this year, plus 7 demos. 9 more games than 2025."
+      },
+      {
+        "label": "CONTROLLER",
+        "value": "80%",
+        "detail": "Of Steam playtime was on a controller. Only 20% on keyboard and mouse."
+      },
+      {
+        "label": "NEW RELEASES",
+        "value": "29%",
+        "detail": "Of Steam playtime went to 2026 games. The Steam average was 10%."
+      }
+    ],
+    "funFacts": [
+      "Started the year by finishing Half-Life on New Year's Day.",
+      "15 games beaten, almost four times as many as in 2024.",
+      "Every game beaten between April 8 and May 17 was a God of War game.",
+      "Pragmata was the longest finish of the year at 29.3 hours.",
+      "Steam's top three by playtime: Pragmata (16%), Ready or Not (15%) and Rise of the Tomb Raider (9%).",
+      "192 Steam achievements across 19 games, 3 of them rare. Add 43 PSN trophies for 235 total.",
+      "Steam hours (~175) are estimated from Replay's playtime shares, since Replay doesn't show a total."
+    ]
+  },
+  "2025": {
+    "tagline": "Finishing the fight: three Halo campaigns and an 82-hour Expedition.",
+    "highlights": [
+      {
+        "label": "LONGEST GAME",
+        "value": "82H",
+        "detail": "Clair Obscur: Expedition 33."
+      },
+      {
+        "label": "HALO COUNT",
+        "value": "3",
+        "detail": "Combat Evolved, Halo 2 Anniversary and Halo 3 in the Master Chief Collection."
+      }
+    ],
+    "funFacts": [
+      "Every game beaten in 2025 was on PC.",
+      "Two perfect 10s: Halo 2 Anniversary and Clair Obscur. Halo 3 made it three."
+    ]
+  }
+}
