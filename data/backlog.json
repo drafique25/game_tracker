@@ -20,7 +20,7 @@
     "title": "Final Fantasy XVI",
     "platform": "ps5",
     "steamAppId": 2515020,
-    "thumb": "https://img.psnprofiles.com/game/l/22648/edc71f07-9e01-42f1-807d-9fa91b3bae39.png",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2515020/header.jpg",
     "priority": "low",
     "progress": 0,
     "wantsPlatinum": "No"
@@ -121,7 +121,7 @@
     "title": "Death Stranding",
     "platform": "ps4",
     "steamAppId": 1850570,
-    "thumb": "https://img.psnprofiles.com/game/l/9955/cb0cb4e9-c805-4906-a3ac-a97c2ff26b76.png",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg",
     "priority": "low",
     "progress": 0.05,
     "wantsPlatinum": "No"
@@ -139,7 +139,7 @@
     "title": "Kingdom Come Deliverence",
     "platform": "ps5",
     "steamAppId": 379430,
-    "thumb": "https://img.psnprofiles.com/game/l/7215/ceae6367-f1e3-4230-9f01-239db614c7a5.png",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379430/header.jpg",
     "priority": "low",
     "progress": 0.05,
     "wantsPlatinum": "No"
@@ -148,7 +148,7 @@
     "title": "Assassins Creed Valhalla",
     "platform": "ps5",
     "steamAppId": 2208920,
-    "thumb": "https://img.psnprofiles.com/game/l/11783/49dccadf-71db-4dcc-9a37-39659bceb24f.png",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg",
     "priority": "low",
     "progress": 0.1,
     "wantsPlatinum": "No"
@@ -157,7 +157,7 @@
     "title": "Fallout 4",
     "platform": "ps4",
     "steamAppId": 377160,
-    "thumb": "https://img.psnprofiles.com/game/l/4012/834e1909-45bf-4786-9d4b-384d444be1eb.png",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg",
     "priority": "low",
     "progress": 0.1,
     "wantsPlatinum": "No"
@@ -203,7 +203,7 @@
     "title": "Shadow of Morder",
     "platform": "ps4",
     "steamAppId": 241930,
-    "thumb": "https://img.psnprofiles.com/game/l/3559/7b028429-8d1a-4765-84a0-ef1f420942e3.png",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/241930/header.jpg",
     "priority": "med",
     "progress": 0.2,
     "wantsPlatinum": "Yes"
@@ -212,7 +212,7 @@
     "title": "Just Cause 3",
     "platform": "ps4",
     "steamAppId": 225540,
-    "thumb": "https://img.psnprofiles.com/game/l/4069/398aa030-6807-478c-9322-f0785b163fa8.png",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225540/header.jpg",
     "priority": "med",
     "progress": 0.25,
     "wantsPlatinum": "No"
@@ -220,7 +220,7 @@
   {
     "title": "The Last of Us",
     "platform": "ps4",
-    "thumb": "https://img.psnprofiles.com/game/l/2752/90044d08-bc2b-46c7-a738-3592c4f76ff4.png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/en/8/86/The_Last_of_Us_Part_I_cover.jpg",
     "priority": "med",
     "progress": 0.25,
     "wantsPlatinum": "No"
@@ -229,7 +229,7 @@
     "title": "GOW Ragnarok Valhalla DLC",
     "platform": "ps5",
     "steamAppId": 2322010,
-    "thumb": "https://img.psnprofiles.com/game/l/19260/484f489a-19bd-46bb-8c65-82741c3674e8.png",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg",
     "priority": "med",
     "progress": 0.7
   },
@@ -237,7 +237,7 @@
     "title": "Ni No Kuni II Revanent Kingdom",
     "platform": "ps4",
     "steamAppId": 589360,
-    "thumb": "https://img.psnprofiles.com/game/l/7410/04ed7443-5976-4cfe-ae35-3c27d2f571ac.png",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/589360/header.jpg",
     "priority": "med",
     "progress": 0.8,
     "wantsPlatinum": "No"
@@ -245,7 +245,7 @@
   {
     "title": "DOOM",
     "platform": "ps4",
-    "thumb": "https://img.psnprofiles.com/game/l/4710/34548a39-27a1-488f-9f17-6e73a79ccc22.png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/en/2/28/Doom_Cover.jpg",
     "priority": "med",
     "progress": 0.9,
     "wantsPlatinum": "No"

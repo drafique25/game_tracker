@@ -333,8 +333,8 @@ function wrappedPage(yearStr) {
 // ------------------------------------------------------------------ PLATFORMS
 function platformsIndex() {
   return {
-    title: 'PLATFORMS',
-    html: `${pageHead('PLATFORMS', 'SELECT YOUR SYSTEM')}
+    title: 'PLAYED GAMES',
+    html: `${pageHead('PLAYED GAMES', `${D.games.length} GAMES · PICK A PLATFORM`)}
 <div class="plat-grid">${PLATFORM_ORDER.map((id) => {
       const p = PLATFORMS[id];
       const gs = D.games.filter((g) => g.platform === id);

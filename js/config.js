@@ -46,7 +46,7 @@ export const PRIORITY = {
 
 export const NAV = [
   { id: 'wrapped',      label: 'WRAPPED' },
-  { id: 'platforms',    label: 'PLATFORMS', dropdown: true },
+  { id: 'platforms',    label: 'PLAYED GAMES', dropdown: true },
   { id: 'achievements', label: 'ACHIEVEMENTS' },
   { id: 'backlog',      label: 'BACKLOG' },
   { id: 'reviews',      label: 'REVIEWS' },
